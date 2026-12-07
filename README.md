@@ -1,6 +1,6 @@
 ## 🧭 Profile Summary
 
-🤖 **Robotics Engineer** with a background in **data-driven identification and modelling methods for robotic actuators** — deriving models of real drivetrain behaviour from measured data, accurate enough to design and tune controllers against rather than just describe after the fact.
+🤖 **Robotics Engineer** with a background in **data-driven identification and modelling methods for robotic actuators** — deriving models of real drivetrain behaviour from measured data, accurate enough to design and tune controllers.
 
 🦾 Hands-on experience with **collaborative robots**, commissioning them across both **proprietary and open-source EtherCAT masters**, and interfacing the drive stack with **ROS 2**.
 
